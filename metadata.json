@@ -1,0 +1,5 @@
+{
+  "name": "QuickDash - Homepage Extension",
+  "description": "A modern, fast, and customizable browser homepage replacement featuring a vertical tabbed interface. Organize your favorite websites with dedicated quick link spaces for each tab, all saved locally in your browser.",
+  "requestFramePermissions": []
+}

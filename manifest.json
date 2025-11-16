@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "QuickDash - Homepage Extension",
+  "description": "A modern, fast, and customizable browser homepage replacement featuring a vertical tabbed interface. Organize your favorite websites with dedicated quick link spaces for each tab, all saved locally in your browser.",
+  "version": "1.0",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' https://cdn.tailwindcss.com https://aistudiocdn.com; style-src 'self' 'unsafe-inline'; object-src 'self'; img-src 'self' data: https://www.google.com;"
+  }
+}
